@@ -1,0 +1,10 @@
+com\futebol\FutebolApiApplication.class
+com\futebol\service\PagamentoService.class
+com\futebol\repository\JogadorRepository.class
+com\futebol\repository\PagamentoRepository.class
+com\futebol\controller\GlobalExceptionHandler.class
+com\futebol\model\Pagamento.class
+com\futebol\model\Jogador.class
+com\futebol\controller\JogadorController.class
+com\futebol\controller\PagamentoController.class
+com\futebol\service\JogadorService.class
